@@ -1,0 +1,176 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.home{
+    position: relative;
+    height: 100vh;
+    background-image: url(./img/photo-1596462502278-27bfdc403348.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgb(0, 0, 0 , 0.5);
+    transition: opacity 0.3s ease;
+
+}
+
+.logo{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    font-size: 15px;
+    color: white;
+}
+
+.logo h4 {
+    font-size: 45px;
+}
+
+.logo {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1.5s ease forwards;
+}
+ @keyframes fadeUp{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+ }
+
+ .containner{
+    max-height: 100vh;
+    background-color: #f7f1e3;
+}
+.card{
+    border-radius: 15px;
+    overflow: hidden;
+}
+.card-top{
+    position: relative;
+    overflow: hidden;
+    height: 250px; 
+}
+.card-top img{
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+.card-top:hover img{
+    transform: scale(1.08);
+}
+.card-top:hover .overlays {
+    opacity: 0.5; 
+}
+.overlays{
+     position: absolute;
+    inset: 0;
+    background-color: rgb(0, 0, 0 , 0.3);
+    transition: opacity 0.3s ease;
+
+}
+.overlay-text{
+    position: absolute;
+    inset: 0;
+    color: white;
+}
+
+.overlay-top{
+    position: absolute;
+    top: 10px;
+    left: 10px;  
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+.favourite{
+    font-size: 22px;
+}
+
+.overlay-buttom{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+.price{
+    border: 1px solid rgb(165, 5, 98);
+    background-color:rgb(165, 5, 98);
+    padding: 2px 5px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.custom-modal {
+  display: none; 
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+ height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+
+.custom-modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.custom-modal-content {
+  background-color: rgba(128, 127, 127, 0.438);
+  backdrop-filter: blur(10px);
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  position: relative;
+  text-align: center;
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+}
+
+.custom-modal.show .custom-modal-content {
+  transform: scale(1);
+}
+
+.custom-modal .close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.custom-modal .close:hover {
+  color: #ff4d4f;
+}
+
+.custom-modal h5 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: white;
+}
+
+.custom-modal p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: white;
+}
